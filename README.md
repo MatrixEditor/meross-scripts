@@ -16,8 +16,14 @@ This repository is built upon research and tools from the following excellent pr
 This repository contains tools and additional information regarding hidden functionalities:
 
 * [Tools & Examples](doc/tools.md)
+
+> [!NOTE]
+> **Update:** There is a blog post series covering the Meross IoT environment+AmebaZII. You
+> can read it here: [Meross IoT Deep Dive - Part I](https://matrixeditor.github.io/posts/meross-part-1/)
+
+Old outdated content:
 * [Device & Chip Deep Dive](doc/firmware.md) (*or: how to brick and unbrick your device*)
-* [Teardown & Pinout](doc/teardown.md)
+
 
 Most important conclusions:
 
