@@ -6,10 +6,10 @@
 > and [meross_lan](https://github.com/krahabb/meross_lan)
 
 This repository is built upon research and tools from the following excellent projects:
-* [Meross](https://github.com/bytespider/Meross) – Initial access
-* [meross-iot](https://github.com/albertogeniola/MerossIot) – Detailed protocol reference
-* [ltchiptool](https://github.com/libretiny-eu/ltchiptool) – Flash structure details
-* [Ameba-AIoT](https://github.com/orgs/Ameba-AIoT/repositories) – Chip documentation
+* [Meross](https://github.com/bytespider/Meross): Initial access
+* [meross-iot](https://github.com/albertogeniola/MerossIot): Detailed protocol reference
+* [ltchiptool](https://github.com/libretiny-eu/ltchiptool): Flash structure details
+* [Ameba-AIoT](https://github.com/orgs/Ameba-AIoT/repositories): Chip documentation
 
 ### Documents
 
